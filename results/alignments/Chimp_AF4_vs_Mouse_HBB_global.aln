@@ -1,0 +1,90 @@
+# Chimp_AF4 vs Mouse_HBB | Global | BLOSUM62
+# Score: -484.50 | Identity: 13.75%
+
+target            0 MDLFDFFRDWDLEQQCHYEQDRSALKKREWERRNQEVQQEDDLFSSGFDLFGEPYKTNKG
+                  0 |--------------.|......|.....|...|.-------------|..|-------|
+query             0 M--------------VHLTDAEKAAVSGLWGKVNA-------------DEVG-------G
+
+target           60 DALANRVQNTLGNYDEMKDLLTNHSNQNHLVGIPKNSVPQNPNNKNEPSFFPEQKNRIIP
+                 60 .||----------------------------------------------------.|..-
+query            26 EAL----------------------------------------------------GRLL-
+
+target          120 PHQDNTHPSAPMPPPSVVILNSTLIHSNRKSKPEWSRDSHNPSTVLASQASGQPNKMQTL
+                120 ------------------------------------------------------------
+query            33 ------------------------------------------------------------
+
+target          180 TQDQSQAKLEDFFVYPAEQPQIGEAEESNPSAKEDSNPNSSGEDAFKEIFQSNSPEESEF
+                180 ------------.|||..|-----------------------------------------
+query            33 ------------VVYPWTQ-----------------------------------------
+
+target          240 AVQAPGSPLVASSLLAPSSGLSVQNFPPGLYCKTSMGQQKPTAYVRPMDGQDQAPDISPT
+                240 ------------------------------------------------------------
+query            40 ------------------------------------------------------------
+
+target          300 LKPSIEFENSFGNLSFGTLLDGKPSAASSKTKLPKFTILQTSEVSLPSDPSCVEEILRES
+                300 -----....|||.||......|--------------------------------------
+query            40 -----RYFDSFGDLSSASAIMG--------------------------------------
+
+target          360 QHLTPGFTLQKWNDPTTRASTKMLEDDLKLSSDEDDLEPVKTLTTQCTATELYQAVEKAK
+                360 ------------------------------------------------------------
+query            57 ------------------------------------------------------------
+
+target          420 PRNNPVNPPLATPQPPPAVQASGGSGSSSESESSSESDSDTESSTTDSESNEAPRVATPE
+                420 ------------------------------------------------------------
+query            57 ------------------------------------------------------------
+
+target          480 PEPPSTNKWQLDKWLNKVTSQNKSFICGQNETPMETISLPPPIIQPMEVQMKVKTNASQV
+                480 -------------------------------------------------..|||..----
+query            57 -------------------------------------------------NAKVKAH----
+
+target          540 PAEPKERPLLSLIREKARPRPTQKIPETKALKHKLSTTSETVSQRTIGKKQPKKVEKNTS
+                540 -----------------------------------------------|||----------
+query            64 -----------------------------------------------GKK----------
+
+target          600 IDEFTWPKPNITSSTPKEKESVELHDPPRGRNKATAHKPAPRKEPRPNIPLAPEKKKYRG
+                600 ------------------------------------------------------------
+query            67 ------------------------------------------------------------
+
+target          660 PGKIVPKSREFIETDSSTSDSNTDQEETLQIKVLPPCIISGGNTAKSKEICGASLTLSTL
+                660 -------------------------------------.|...|..-----------|..|
+query            67 -------------------------------------VITAFNDG-----------LNHL
+
+target          720 MSSSGSNNNLSISNEEPTFSPIPVMQTEMLSPLRDHENLKNLWVKIDLDLLSRVPGHNSL
+                720 .|..|------------||..........|..--|.||...|.-----.....|.||.--
+query            79 DSLKG------------TFASLSELHCDKLHV--DPENFRLLG-----NMIVIVLGHH--
+
+target          780 HAAPAKPDHKETATKPKRQTALTAVEKPAPKGKRKHKPTEVAEKIPEKKQRLEEATTICL
+                780 ------------------------------------------------------------
+query           118 ------------------------------------------------------------
+
+target          840 LPPCISPAPPHKPPNTRENNSSRRANRRKEEKLFPPPLSPLPEDPPRRRNVSGNNGPFGQ
+                840 ---------------------------------------------------------.|.
+query           118 ---------------------------------------------------------LGK
+
+target          900 DKNIAMTGQITSTKPKRTEGKFCATFKGISVNEGDTPKKASSATITVTNTAIATATVTAT
+                900 |-----------------------------------------------------.|..|.
+query           121 D-----------------------------------------------------FTPAAQ
+
+target          960 AIVTTTVTATATATATTTTTTTTISTITSTITTGLMDSSHLEMTSWAALPLLSSSSTNVR
+                960 |.....|...|.|-----------------------------------------------
+query           128 AAFQKVVAGVAAA-----------------------------------------------
+
+target         1020 RPKLTFDDSVHNADYYMQEAKKLKHKADALFEKFGKAVNYADAALSFTECGNAMERDPLE
+               1020 ----------------------|.||----------------------------------
+query           141 ----------------------LAHK----------------------------------
+
+target         1080 AKSPYTMYSETVELLRYAMRLKNFASPLASDGDKKLAVLCYRCLSLLYLRMFKLKKDHAM
+               1080 ------------------------------------------------------------
+query           145 ------------------------------------------------------------
+
+target         1140 KYSRSLMEYFKQNASKVAQIPSPWVGNGKNTPSPVSLNNVSPINAMGNCNNGPVTIPQRI
+               1140 ------------------------------------------------------------
+query           145 ------------------------------------------------------------
+
+target         1200 HHMAASHVNITSNVLRGYEHWDMADKLTRENKEFFGDLDTLMGPLTQHSSMTNLVRYVRQ
+               1200 .|----------------------------------------------------------
+query           145 YH----------------------------------------------------------
+
+target         1260 GLCWLRIDAHLL 1272
+               1260 ------------ 1272
+query           147 ------------  147

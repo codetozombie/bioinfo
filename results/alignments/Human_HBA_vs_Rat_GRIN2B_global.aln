@@ -1,0 +1,102 @@
+# Human_HBA vs Rat_GRIN2B | Global | BLOSUM62
+# Score: -556.50 | Identity: 13.75%
+
+target            0 M---------------------------------------VLSPADKTNVKAAWGKVGAH
+                  0 |---------------------------------------.....|....|.|..|...|
+query             0 MKPSAECCSPKFWLVLAVLAVSGSKARSQKSPPSIGIAVILVGTSDEVAIKDAHEKDDFH
+
+target           21 ---------------------------------------AGEYGAEALERM--FLS----
+                 60 ---------------------------------------|.....||....--|.|----
+query            60 HLSVVPRVELVAMNETDPKSIITRICDLMSDRKIQGVVFADDTDQEAIAQILDFISAQTL
+
+target           36 ------------------------------------------------FPTTKTYFPHF-
+                120 ------------------------------------------------|....||||..-
+query           120 TPILGIHGGSSMIMADKDESSMFFQFGPSIEQQASVMLNIMEEYDWYIFSIVTTYFPGYQ
+
+target           47 ---------------------------DLSHGSAQV------------------------
+                180 ---------------------------.|..|....------------------------
+query           180 DFVNKIRSTIENSFVGWELEEVLLLDMSLDDGDSKIQNQLKKLQSPIILLYCTKEEATYI
+
+target           56 ------------------------------------------------------------
+                240 ------------------------------------------------------------
+query           240 FEVANSVGLTGYGYTWIVPSLVAGDTDTVPSEFPTGLISVSYDEWDYGLPARVRDGIAII
+
+target           56 ------------------------------------------------------------
+                300 ------------------------------------------------------------
+query           300 TTAASDMLSEHSFIPEPKSSCYNTHEKRIYQSNMLNRYLINVTFEGRNLSFSEDGYQMHP
+
+target           56 ------------------------------------------------------------
+                360 ------------------------------------------------------------
+query           360 KLVIILLNKERKWERVGKWKDKSLQMKYYVWPRMCPETEEQEDDHLSIVTLEEAPFVIVE
+
+target           56 -------------------------------------KG---------------------
+                420 -------------------------------------||---------------------
+query           420 SVDPLSGTCMRNTVPCQKRIISENKTDEEPGYIKKCCKGFCIDILKKISKSVKFTYDLYL
+
+target           58 -----HGKKV--------------------------------------------------
+                480 -----||||.--------------------------------------------------
+query           480 VTNGKHGKKINGTWNGMIGEVVMKRAYMAVGSLTINEERSEVVDFSVPFIETGISVMVSR
+
+target           63 ---------------ADA---------LTNAVA---------------------------
+                540 ---------------||.---------...|||---------------------------
+query           540 SNGTVSPSAFLEPFSADVWVMMFVMLLIVSAVAVFVFEYFSPVGYNRCLADGREPGGPSF
+
+target           72 ----------------------------------------------------------HV
+                600 ----------------------------------------------------------.|
+query           600 TIGKAIWLLWGLVFNNSVPVQNPKGTTSKIMVSVWAFFAVIFLASYTANLAAFMIQEEYV
+
+target           74 DDM----------PNALSA-------------------LSDLHAH--KLRVDPVNFKLLS
+                660 |..----------||..|.-------------------....||.--|.....|...|||
+query           660 DQVSGLSDKKFQRPNDFSPPFRFGTVPNGSTERNIRNNYAEMHAYMGKFNQRGVDDALLS
+
+target          103 ------------------------HCLLVTLAA---------------------------
+                720 ------------------------.|.|||...---------------------------
+query           720 LKTGKLDAFIYDAAVLNYMAGRDEGCKLVTIGSGKVFASTGYGIAIQKDSGWKRQVDLAI
+
+target          112 -----------------------------------------------------------H
+                780 -----------------------------------------------------------|
+query           780 LQLFGDGEMEELEALWLTGICHNEKNEVMSSQLDIDNMAGVFYMLGAAMALSLITFICEH
+
+target          113 L-----------------------------------------------------------
+                840 |-----------------------------------------------------------
+query           840 LFYWQFRHCFMGVCSGKPGMVFSISRGIYSCIHGVAIEERQSVMNSPTATMNNTHSNILR
+
+target          114 ----------------------------------------------------PAE-----
+                900 ----------------------------------------------------|.|-----
+query           900 LLRTAKNMANLSGVNGSPQSALDFIRRESSVYDISEHRRSFTHSDCKSYNNPPCEENLFS
+
+target          117 --------------------------------------------------FT--------
+                960 --------------------------------------------------||--------
+query           960 DYISEVERTFGNLQLKDSNVYQDHYHHHHRPHSIGSTSSIDGLYDCDNPPFTTQPRSISK
+
+target          119 ------------------------------------------------------------
+               1020 ------------------------------------------------------------
+query          1020 KPLDIGLPSSKHSQLSDLYGKFSFKSDRYSGHDDLIRSDVSDISTHTVTYGNIEGNAAKR
+
+target          119 ------------PAVHAS-----------------------------------LDKF---
+               1080 ------------||...|-----------------------------------||.|---
+query          1080 RKQQYKDSLKKRPASAKSRREFDEIELAYRRRPPRSPDHKRYFRDKEGLRDFYLDQFRTK
+
+target          129 ------------------------------------------------------------
+               1140 ------------------------------------------------------------
+query          1140 ENSPHWEHVDLTDIYKERSDDFKRDSVSGGGPCTNRSHLKHGTGEKHGVVGGVPAPWEKN
+
+target          129 ------------------------------------------------------------
+               1200 ------------------------------------------------------------
+query          1200 LTNVDWEDRSGGNFCRSCPSKLHNYSSTVAGQNSGRQACIRCEACKKAGNLYDISKDNSL
+
+target          129 ---------LASVSTVLTSKYR--------------------------------------
+               1260 ---------.|..|.....||.--------------------------------------
+query          1260 QELDQPAAPVAVTSNASSTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPR
+
+target          142 ------------------------------------------------------------
+               1320 ------------------------------------------------------------
+query          1320 SVSLKDKGRFMDGSPYAHMFEMPAGESSFANKSSVPTAGHHHNNPGSGYMLSKSLYPDRV
+
+target          142 ------------------------------------------------------------
+               1380 ------------------------------------------------------------
+query          1380 TQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKTRPDFRALVTNKPVVSALHGAVPGRF
+
+target          142 ------------------------------------------  142
+               1440 ------------------------------------------ 1482
+query          1440 QKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV 1482

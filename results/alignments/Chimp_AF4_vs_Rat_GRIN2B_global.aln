@@ -1,0 +1,118 @@
+# Chimp_AF4 vs Rat_GRIN2B | Global | BLOSUM62
+# Score: -90.00 | Identity: 12.50%
+
+target            0 MDLFDFFRDWDLEQQCHYEQDRSALKKREWERRNQEVQQEDDLFSSGFDLFGEPYKTNKG
+                  0 |-----------------...........|------------|........|......|.
+query             0 M-----------------KPSAECCSPKFW------------LVLAVLAVSGSKARSQKS
+
+target           60 DALANRVQNTLGNYDE--MKDLLTNHSNQ--NHLVGIPKNSVPQNPNNKNEP--------
+                 60 ...........|..||--.||.---|...--.||...|.--|.....|...|--------
+query            31 PPSIGIAVILVGTSDEVAIKDA---HEKDDFHHLSVVPR--VELVAMNETDPKSIITRIC
+
+target          108 SFFPEQKNRIIPPHQDNTHPSA-----------PMPPPSVVILNSTLIHSNRKSKPEWSR
+                120 ......|....-...|.|...|-----------...|.......|..|............
+query            86 DLMSDRKIQGV-VFADDTDQEAIAQILDFISAQTLTPILGIHGGSSMIMADKDESSMFFQ
+
+target          157 DSHNPSTVLASQASGQPNKMQTLTQDQSQAKLEDFFV-------YPAEQPQIGEAEESNP
+                180 --..||--...|||...|.|...----------|...-------.|..|.......----
+query           145 --FGPS--IEQQASVMLNIMEEY----------DWYIFSIVTTYFPGYQDFVNKIR----
+
+target          210 SAKEDS-----------------NPNSSGEDAFKEIFQSNSP--------EESEFAVQAP
+                240 |..|.|-----------------...|......|..---.||--------||........
+query           187 STIENSFVGWELEEVLLLDMSLDDGDSKIQNQLKKL---QSPIILLYCTKEEATYIFEVA
+
+target          245 --------GSPLVASSLLAPSSGLSVQNFPPGL----YCKTSMGQQKPTAYVRPMDG---
+                300 --------|......||.|.........||.||----|.....|..-----.|..||---
+query           244 NSVGLTGYGYTWIVPSLVAGDTDTVPSEFPTGLISVSYDEWDYGLP-----ARVRDGIAI
+
+target          290 -----QDQAPDIS--PTLKPS---------------------IEFENSFGNLSFGTLLDG
+                360 -----.|.....|--|..|.|---------------------..||..--||||..--||
+query           299 ITTAASDMLSEHSFIPEPKSSCYNTHEKRIYQSNMLNRYLINVTFEGR--NLSFSE--DG
+
+target          322 KPSAASSKTKLPKFTIL------QTSEVSLPSDPS-----------CVEEILRESQHLT-
+                420 ....-------||..|.------....|....|.|-----------|.|....|..||.-
+query           355 YQMH-------PKLVIILLNKERKWERVGKWKDKSLQMKYYVWPRMCPETEEQEDDHLSI
+
+target          364 -----PGFTLQKWNDP---TTRASTKMLEDDLKLSSDEDDLEP--------------VKT
+                480 -----..|......||---|....|.......-.|....|.||--------------.|.
+query           408 VTLEEAPFVIVESVDPLSGTCMRNTVPCQKRI-ISENKTDEEPGYIKKCCKGFCIDILKK
+
+target          402 LTTQCTAT-ELYQAV--EKAKPRNNPVNPPLATPQPPPAVQASGG---SGSSSESESSSE
+                540 .......|-.||...--...|..|...|..........|..|.|.---....||....|.
+query           467 ISKSVKFTYDLYLVTNGKHGKKINGTWNGMIGEVVMKRAYMAVGSLTINEERSEVVDFSV
+
+target          456 SDSDTESSTTDSESNEAPRVATPEP----EPPSTNKWQLDKWLNKVTSQNKSFI------
+                600 ....|..|...|.||-----.|..|----||.|...|..........|....|.------
+query           527 PFIETGISVMVSRSN-----GTVSPSAFLEPFSADVWVMMFVMLLIVSAVAVFVFEYFSP
+
+target          506 CGQNET---------PMETI------------SLPPPIIQPMEVQMKVKTN---------
+                660 .|.|..---------|..||------------....|...|.....|....---------
+query           582 VGYNRCLADGREPGGPSFTIGKAIWLLWGLVFNNSVPVQNPKGTTSKIMVSVWAFFAVIF
+
+target          536 ---------ASQVPAEPKERPLLSLIREKARPRPTQKIPETKALKHKLSTTSETVSQRTI
+                720 ---------|.....|....--.|....|...||....|-----.....|.......|.|
+query           642 LASYTANLAAFMIQEEYVDQ--VSGLSDKKFQRPNDFSP-----PFRFGTVPNGSTERNI
+
+target          587 -----------GKKQPKKVE------KNTSIDEFTWPKPNITSSTPKEKESVELHDPPRG
+                780 -----------||.....|.------|....|.|..............-|...|.....|
+query           695 RNNYAEMHAYMGKFNQRGVDDALLSLKTGKLDAFIYDAAVLNYMAGRD-EGCKLVTIGSG
+
+target          630 RNKA-TAHKPAPRKEP--RPNIPLAPEKKKYRGPGKIVPKSREFIETDSSTSDSNTDQEE
+                840 ...|-|....|..|..--.....||--.....|.|..-----|..|....|........|
+query           754 KVFASTGYGIAIQKDSGWKRQVDLA--ILQLFGDGEM-----EELEALWLTGICHNEKNE
+
+target          687 TL--QIKVLPPCIISGGNTAKSKEICGASLTLSTL----------------MSSSGSNNN
+                900 ..--|...--------.|.|......||...||..----------------|........
+query           807 VMSSQLDI--------DNMAGVFYMLGAAMALSLITFICEHLFYWQFRHCFMGVCSGKPG
+
+target          729 LSISNEEPTFS-----PIPVMQTEMLSPL----RDHENLKNLWVKIDLDLLSRVPGHNSL
+                960 ...|......|-----.|...|..|.||.----..|.|.--------|.||........|
+query           859 MVFSISRGIYSCIHGVAIEERQSVMNSPTATMNNTHSNI--------LRLLRTAKNMANL
+
+target          780 HAAPAKPDHKETATKPKRQTALTAVEKPAPKGKRKHKPTEVAEKIPEKKQRLEEATTICL
+               1020 ......|-----------|.||...-------.|........|------.|.......|.
+query           911 SGVNGSP-----------QSALDFI-------RRESSVYDISE------HRRSFTHSDCK
+
+target          840 L---PPCISPAPPHKPPNTRENNSSRRANRRKEEKLFPPPLSPL----------------
+               1080 .---|||-------------------------||.||....|..----------------
+query           947 SYNNPPC-------------------------EENLFSDYISEVERTFGNLQLKDSNVYQ
+
+target          881 --------PEDPPRRRNVSG----NNGPF-GQDKNIAMTGQITSTKP--------KRTE-
+               1140 --------|..........|----.|.||-.|...|-------|.||--------|...-
+query           982 DHYHHHHRPHSIGSTSSIDGLYDCDNPPFTTQPRSI-------SKKPLDIGLPSSKHSQL
+
+target          919 ----GKFCATFKGISVNEGDTPKKASSATITVTNTAIATATVTATAIVTTTVTATATATA
+               1200 ----|||--.||.......|.........|.-----------------------------
+query          1035 SDLYGKF--SFKSDRYSGHDDLIRSDVSDIS-----------------------------
+
+target          975 TTTTTTTTISTITSTITTGLMDSSHLE------MTSWAALPLLSSSSTNV--------RR
+               1260 ------------|.|.|.|........------..|....|....|....--------||
+query          1064 ------------THTVTYGNIEGNAAKRRKQQYKDSLKKRPASAKSRREFDEIELAYRRR
+
+target         1021 P------KLTFDDSVHNADYYMQEAKKLKHKADALFEKFGKAVNYADAALSFTECGNAME
+               1320 |------|..|.|.....|.|............---------....|......|......
+query          1112 PPRSPDHKRYFRDKEGLRDFYLDQFRTKENSPH---------WEHVDLTDIYKERSDDFK
+
+target         1075 RDPLEAKSPYTMYSETVELLRYA-------------------------------------
+               1380 ||......|.|..|.----|...-------------------------------------
+query          1163 RDSVSGGGPCTNRSH----LKHGTGEKHGVVGGVPAPWEKNLTNVDWEDRSGGNFCRSCP
+
+target         1098 MRLKNFASPLASDGDKKLAVLCYRCLSLLYL-RMFKLKKDHAMKYSRSLMEY--------
+               1440 ..|.|..|..|.......|--|.||......-......||.------||.|.--------
+query          1219 SKLHNYSSTVAGQNSGRQA--CIRCEACKKAGNLYDISKDN------SLQELDQPAAPVA
+
+target         1149 FKQNAS--KVAQIPSPWVGNGKN-----------------------TPSPVSLNNV----
+               1500 ...|||--|..|.|.......||-----------------------.|..|||...----
+query          1271 VTSNASSTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFM
+
+target         1180 --SPINAMGNCNNG------PVTIPQRIHHMAASHVNITSNVLRGYEHWDMADKLTRE--
+               1560 --||...|.....|------....|...||----|.|..|.........--.|..|..--
+query          1331 DGSPYAHMFEMPAGESSFANKSSVPTAGHH----HNNPGSGYMLSKSLY--PDRVTQNPF
+
+target         1230 -------------NKEFFGDLDTLMGPLTQHSSMTNLVR---------------------
+               1620 -------------.|..|....|..|..........||.---------------------
+query          1385 IPTFGDDQCLLHGSKSYFFRQPTVAGASKTRPDFRALVTNKPVVSALHGAVPGRFQKDIC
+
+target         1256 ------------------------YVRQGLCWLRIDAHLL 1272
+               1680 ------------------------.|...|.....|---. 1720
+query          1445 IGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESD---V 1482
